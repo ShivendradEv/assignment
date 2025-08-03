@@ -1,0 +1,43 @@
+.navbar {
+    background: #7928fa;
+    padding: 20px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.navbar .navbar-brand img {
+    width: 50px;
+}
+
+.navbar button {
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.navbar ul {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.navbar ul li button {
+    margin-left: 15px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    padding: 5px 0;
+    transition: all .5s ease;
+}
+
+.navbar ul li button.active,
+.navbar ul li button:hover {
+    border-color: #fff;
+}
